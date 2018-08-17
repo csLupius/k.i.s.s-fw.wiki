@@ -17,8 +17,8 @@ App.View.Sample = function () {
 Prepare function must be called before any other.
 This function creates the container element, loads the template and fills [data-resource] fields from ResourceManager
 #### Parameters
-parent : HTMLElement where this view will be showed.
-attr : Sets attributes to cElement object
+* parent : HTMLElement where this view will be showed.
+* attr : Sets attributes to cElement object
 * ### display
 ``` Sample.display(true) ```
 appends cElement to parent
