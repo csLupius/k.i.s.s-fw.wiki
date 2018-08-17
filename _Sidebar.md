@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/csLupius/k.i.s.s-fw/wiki)
 - Core
- - View.Core
- - Component.Core
+    - [View.Core](https://github.com/csLupius/k.i.s.s-fw/wiki/View.Core)
+    - Component.Core
